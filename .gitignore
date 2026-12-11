@@ -18,6 +18,9 @@
 # FPGA build outputs: IP, .bit, .hwh, reports.
 /hw/build/
 
+# The C baseline binary. The source is cnn_int.c.
+/cpu_baseline/cnn_int
+
 # Python and tooling
 __pycache__/
 *.py[cod]
